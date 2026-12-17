@@ -1,0 +1,18 @@
+count_between = 0
+between = False
+
+while True:
+    name = input("Введите имя участника (пустая строка — завершение): ").strip()
+    if name == "":
+        break
+    if name == "Александра":
+        between = True
+        continue
+    if name == "Левон":
+        break
+    if between:
+        count_between += 1
+else:
+    print("Ввод завершён без стоп-значения")
+
+print(count_between)
